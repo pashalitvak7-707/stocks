@@ -141,3 +141,50 @@ dist
 vite.config.js.timestamp-*
 vite.config.ts.timestamp-*
 .vite/
+
+# ===== Kronos / Python =====
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+develop-eggs/
+eggs/
+.eggs/
+parts/
+sdist/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Jupyter Notebook
+.ipynb_checkpoints
+
+# PyCharm
+.idea/
+
+# Data files (large)
+*.feather
+*.parquet
+*.h5
+*.hdf5
+
+# Model files (large)
+*.pth
+*.pt
+*.ckpt
+*.bin
+
+# Python environments
+.venv
+venv/
+env/
+ENV/
+
+# Temporary
+*.tmp
+*.temp
+temp/
+tmp/
+.python-version
